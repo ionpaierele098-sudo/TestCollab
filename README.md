@@ -1,9 +1,10 @@
 # TestCollab
 
-Proiectul este realizat în echipă pentru exersarea comenzilor Git.
+Acesta este proiectul de test al echipei. 
 
 Elevul B contribuie la dezvoltarea și actualizarea repository-ului.
-## Echipa
-Echipa este formată din Paierele Ion și Melnic Marin.
 
+## Echipa
+
+Echipa este formată din Paierele Ion și Melnic Marin.
 
