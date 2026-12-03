@@ -1,6 +1,6 @@
 # TestCollab
 
-Proiectul este realizat în echipă pentru exersarea comenzilor Git.
+Proiectul TestCollab este realizat de Elev A si Elev B.
 
 Elevul B contribuie la dezvoltarea și actualizarea repository-ului.
 ## Echipa
